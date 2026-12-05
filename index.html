@@ -4,13 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>29115 Tamaric Avenue · Bradner, Abbotsford</title>
-<meta name="description" content="A private country estate on 18.43 acres in Bradner, Abbotsford. 5 bed, 7 bath, 9,316 sq ft. Offered at $9,770,000.">
+<meta name="description" content="A private golf and equestrian estate on 18.43 acres in Bradner, Abbotsford. 5 bed, 7 bath, 9,316 sq ft. Offered at $9,770,000.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="29115 Tamaric Avenue · Bradner, Abbotsford">
-<meta property="og:description" content="A private country estate on 18.43 acres. 5 bed · 7 bath · 9,316 sq ft. $9,770,000.">
+<meta property="og:description" content="A private golf and equestrian estate on 18.43 acres. 5 bed · 7 bath · 9,316 sq ft. $9,770,000.">
 <meta property="og:url" content="https://tamaric.sheenareimer.com/">
 <meta property="og:image" content="https://tamaric.sheenareimer.com/pages/p-01.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script>
+  // Google Analytics: put your GA4 Measurement ID here (Admin > Data streams > your web stream).
+  var GA_ID = "G-J0NZ9WDP3Z";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (/^G-[A-Z0-9]+$/.test(GA_ID) && GA_ID !== "G-XXXXXXXXXX") {
+    var ga = document.createElement("script");
+    ga.async = true;
+    ga.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(ga);
+    gtag("js", new Date());
+    gtag("config", GA_ID);
+  }
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%231d1a17%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Georgia,serif%22 font-size=%2218%22 fill=%22%23c9ad84%22 text-anchor=%22middle%22%3ET%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,19 +121,19 @@ h1{font:300 clamp(30px,4.4vw,50px)/1.05 "Cormorant Garamond",Georgia,serif;lette
 (function () {
   // One entry per spread image in the "pages" folder, in order: [file, title, description]
   var spreads = [
-    ["p-01.jpg", "Cover", "29115 Tamaric Avenue, a private country estate on 18.43 acres in Bradner, Abbotsford"],
-    ["p-02.jpg", "The estate", "Aerial view of the house, pool and putting green"],
-    ["p-03.jpg", "Gather", "Chef's kitchen with two islands, one granite and one Calacatta Manhattan quartz waterfall"],
-    ["p-04.jpg", "Connect", "Double-height great room; dining area glass walls slide open to the outdoors"],
-    ["p-05.jpg", "Light", "Timber staircase under a wrought-iron chandelier"],
-    ["p-06.jpg", "Relax", "Primary suite and ensuite with smart privacy windows and a freestanding soaking tub"],
-    ["p-07.jpg", "Rejuvenate", "Cedar sauna by the pool and a private gym opening to the lawn"],
-    ["p-08.jpg", "Restore", "Infinity pool, covered outdoor kitchen and lounge"],
-    ["p-09.jpg", "Roam", "Aerial of the grounds and private putting green at golden hour"],
-    ["p-10.jpg", "Contemplate", "Temperature-controlled, glass-enclosed wine room and games room"],
-    ["p-11.jpg", "Play", "Collector's garage with lounge, golf simulator and sports court"],
-    ["p-12.jpg", "Ride", "Riding ring and stable block with four stables, tack room, office and two oversize garages"],
-    ["p-13.jpg", "Space", "Guest suite above the stables with its own kitchen, laundry, living room and fireplace"],
+    ["p-01.jpg", "Cover", "29115 Tamaric Avenue, a private golf and equestrian estate on 18.43 acres in Bradner, Abbotsford"],
+    ["p-02.jpg", "The estate", "Golf, horses and home, on 18 private acres. Aerial view of the house, pool and putting green"],
+    ["p-03.jpg", "Roam", "Aerial of the grounds and private putting green at golden hour"],
+    ["p-04.jpg", "Golf", "A private golf estate in Abbotsford: a 27,000 sq ft natural bentgrass green, bunkers and a Full Swing simulator studio"],
+    ["p-05.jpg", "Play", "Collector's garage with lounge, golf simulator and sports court"],
+    ["p-06.jpg", "Ride", "Riding ring and stable block with four stables, laundry and tack room, office and two oversize garages"],
+    ["p-07.jpg", "Space", "Guest suite above the stables with its own kitchen, laundry, living room and fireplace"],
+    ["p-08.jpg", "Gather", "Chef's kitchen with two islands, one granite and one Calacatta Manhattan quartz waterfall"],
+    ["p-09.jpg", "Connect", "Double-height great room; dining area glass walls slide open to the outdoors"],
+    ["p-10.jpg", "Light", "Timber staircase under a wrought-iron chandelier"],
+    ["p-11.jpg", "Relax", "Primary suite and ensuite with smart privacy windows and a freestanding soaking tub"],
+    ["p-12.jpg", "Rejuvenate", "Cedar sauna by the pool and a private gym opening to the lawn"],
+    ["p-13.jpg", "Restore", "Infinity pool, covered outdoor kitchen and lounge"],
     ["p-14.jpg", "Every reason to stay", "Feature list: residence, outdoor living, recreation and equestrian, the setting"],
     ["p-15.jpg", "At a glance", "Property details: price, lot size, titles, zoning, bedrooms, bathrooms, livable area and services"],
     ["p-16.jpg", "Home", "Contact Sheena Reimer for a private viewing"]
@@ -172,7 +186,17 @@ h1{font:300 clamp(30px,4.4vw,50px)/1.05 "Cormorant Garamond",Georgia,serif;lette
     next.disabled = portrait ? idx >= total - 1 : idx >= total - 2;
     tocBtns.forEach(function (b, j) { b.setAttribute("aria-current", j === spread); });
     try { history.replaceState(null, "", "#" + (spread + 1)); } catch (e) {}
+    if (spread !== lastTracked) {
+      lastTracked = spread;
+      gtag("event", "brochure_page", { page_number: spread + 1, page_title: spreads[spread][1] });
+    }
   }
+  var lastTracked = -1;
+  document.querySelectorAll(".contact a.btn").forEach(function (a) {
+    a.addEventListener("click", function () {
+      gtag("event", "contact_click", { method: a.href.indexOf("tel:") === 0 ? "phone" : "email" });
+    });
+  });
   flip.on("flip", update);
   flip.on("changeOrientation", update);
   flip.on("init", update);
